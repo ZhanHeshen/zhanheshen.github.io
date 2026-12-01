@@ -7,10 +7,10 @@
 @media(max-width:640px){.profile-photo{float:none;width:190px;max-width:65%;margin:0 auto 25px}}
 
 @media(min-width:641px){
-  .about{display:grid;grid-template-columns:minmax(0,1fr) clamp(170px,23vw,220px);column-gap:32px;grid-template-areas:"name photo" "affiliation photo" "bio photo" "links photo"}
+  .about{display:grid;grid-template-columns:minmax(0,1fr) clamp(170px,23vw,220px);column-gap:32px;grid-template-areas:"name photo" "affiliation photo" "bio photo" "notice photo" "links photo"}
   .about h1{grid-area:name}
   .about .affiliation{grid-area:affiliation}
-  .about>p:not(.affiliation):not(.profile-links){grid-area:bio;margin-bottom:0}
+  .about>p:not(.affiliation):not(.profile-links):not(.job-market){grid-area:bio;margin-bottom:0}
   .about .profile-photo{grid-area:photo;float:none;align-self:center;width:100%;max-width:220px;margin:0}
   .about .profile-links{grid-area:links;clear:none;margin-bottom:0}
 }
@@ -18,3 +18,6 @@
 /* Center the face within the circular portrait without changing the original photo. */
 .profile-photo{overflow:hidden}
 .profile-photo>img{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover;transform:translate(-6%,-8%) scale(1.24)}
+
+.about .job-market{grid-area:notice;color:#b42318;margin:16px 0 0}
+.about .job-market a{color:inherit;text-decoration:underline}
